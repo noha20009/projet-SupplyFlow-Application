@@ -1,4 +1,8 @@
 package org.example.projetsupplyflow.repository;
 
-public class MouvementStockRepository {
+
+import org.example.projetsupplyflow.model.MouvementStock;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface MouvementStockRepository extends JpaRepository<MouvementStock, Long> {
 }
